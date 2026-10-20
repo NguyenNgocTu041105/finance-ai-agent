@@ -1,6 +1,21 @@
-google-genai>=2.29.0
+# Core LLM & Fallback
+google-genai>=2.30.0
 python-dotenv>=1.2.4
 litellm>=1.105.0
-yfinance>=1.7.0
-pandas>=2.2.0
+
+# Financial Data
 vnstock>=4.0.0
+yfinance>=1.7.0
+pandas>=2.3.0
+
+# RAG & Document Processing
+pypdf>=6.20.0
+chromadb>=1.5.0
+langchain>=1.4.0
+langchain-core>=1.6.0
+langchain-community>=0.4.0
+langchain-chroma>=1.1.0
+langchain-google-genai>=4.4.0
+
+# Testing & Quality
+pytest>=8.0.0

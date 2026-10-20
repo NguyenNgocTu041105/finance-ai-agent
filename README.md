@@ -3,14 +3,14 @@
 Dự án trợ lý AI tài chính cá nhân & phân tích báo cáo tài chính sử dụng Gemini API, LiteLLM, và các kỹ thuật RAG / AI Agent nâng cao.
 
 ## 🚀 Tính năng dự kiến & Lộ trình
-- **Giai đoạn 1**: LLM API & Multi-Model Fallback (Gemini + LiteLLM)
-- **Giai đoạn 2**: RAG nâng cao cho Báo cáo tài chính (BCTC)
-- **Giai đoạn 3**: AI Agent & Observability
-- **Giai đoạn 4**: Backend FastAPI
-- **Giai đoạn 5**: Frontend React
-- **Giai đoạn 6**: Tích hợp & Hoàn thiện
+- **Giai đoạn 1**: LLM API & Multi-Model Fallback (Gemini + LiteLLM + vnstock) ✅
+- **Giai đoạn 2**: RAG nâng cao cho Báo cáo tài chính (BCTC có citation trang) 🔄 (Đang thực hiện)
+- **Giai đoạn 3**: AI Agent & Observability (LangGraph + Langfuse)
+- **Giai đoạn 4**: Backend FastAPI (Streaming SSE)
+- **Giai đoạn 5**: Frontend React (Giao diện Chat & Tra cứu BCTC)
+- **Giai đoạn 6**: Tích hợp & Kiểm thử toàn diện
 - **Giai đoạn 7**: Docker, CI/CD & Deploy
-- **Giai đoạn 8**: Nâng cao & Backtesting
+- **Giai đoạn 8**: Mở rộng thị trường quốc tế (Hoãn Backtesting theo Roadmap 3.3)
 
 ## 🛠️ Cài đặt & Khởi chạy (Backend)
 
