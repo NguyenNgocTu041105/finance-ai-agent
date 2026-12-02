@@ -5,9 +5,8 @@ Sử dụng llm_client (có fallback) và tools (lấy dữ liệu chứng khoá
 
 
 import json
-from llm_client import call_llm
-from tools import AVAILABLE_TOOLS, TOOLS_SCHEMA
-
+from app.llm.fallback import call_llm
+from app.services.stock_service import AVAILABLE_TOOLS, TOOLS_SCHEMA
 
 SYSTEM_PROMPT = """
 Bạn là trợ lý tài chính chuyên về chứng khoán Việt Nam, đồng thời là chuyên gia kinh tế.

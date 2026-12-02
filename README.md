@@ -4,13 +4,14 @@ Dự án trợ lý AI tài chính cá nhân & phân tích báo cáo tài chính 
 
 ## 🚀 Tính năng dự kiến & Lộ trình
 - **Giai đoạn 1**: LLM API & Multi-Model Fallback (Gemini + LiteLLM + vnstock) ✅
-- **Giai đoạn 2**: RAG nâng cao cho Báo cáo tài chính (BCTC có citation trang) 🔄 (Đang thực hiện)
-- **Giai đoạn 3**: AI Agent & Observability (LangGraph + Langfuse)
+- **Giai đoạn 2**: RAG nâng cao cho Báo cáo tài chính (PDF Text + Scan Vision, Hybrid Search BM25 + ChromaDB + RRF, Citation trang, Pytest) ✅
+- **Giai đoạn 2.5**: Thiết kế kiến trúc & ADR (`docs/`) 🔄 (Tiếp theo)
+- **Giai đoạn 3**: AI Agent & Observability (Router–Tool–Solver + LangGraph + Langfuse)
 - **Giai đoạn 4**: Backend FastAPI (Streaming SSE)
 - **Giai đoạn 5**: Frontend React (Giao diện Chat & Tra cứu BCTC)
 - **Giai đoạn 6**: Tích hợp & Kiểm thử toàn diện
 - **Giai đoạn 7**: Docker, CI/CD & Deploy
-- **Giai đoạn 8**: Mở rộng thị trường quốc tế (Hoãn Backtesting theo Roadmap 3.3)
+- **Giai đoạn 8**: Mở rộng thị trường quốc tế & Tối ưu hóa hệ thống
 
 ## 🛠️ Cài đặt & Khởi chạy (Backend)
 

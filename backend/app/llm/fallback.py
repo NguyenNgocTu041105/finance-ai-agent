@@ -5,8 +5,8 @@ from dotenv import load_dotenv
 from litellm import completion
 
 # load API keys từ .env
-env_path = Path(__file__).resolve().parent / ".env"
-load_dotenv(dotenv_path=env_path)
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
+load_dotenv(dotenv_path=BASE_DIR / ".env")
 
 # Danh sách các model theo mức độ ưu tiên
 MODEL_FALLBACKS = [
